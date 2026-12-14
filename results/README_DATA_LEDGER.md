@@ -1,4 +1,6 @@
-# README data ledger
+# Archived README data ledger
+
+The references below apply to the [original paper](../README_ARCHIVE.md).
 
 Every figure the README cites, with its source. Working scratch — not the README.
 Data ends: QQQ runs **2026-06-11**; SPY protocol-era runs **2026-07-01** (disclosed
