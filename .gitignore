@@ -220,6 +220,9 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+# Frozen price downloads. Not in Git, so copy this folder when moving the project
+price_cache/
+
 # Run logs & console captures (build artifacts, not deliverables)
 results/logs/
 *.out

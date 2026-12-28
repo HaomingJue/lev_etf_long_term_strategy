@@ -8,7 +8,9 @@ import sys
 import urllib.request
 
 ROOT = Path(__file__).resolve().parent
-CACHE = ROOT / "__pycache__"
+# Frozen Yahoo prices behind the published results. Yahoo revises its history, so a
+# fresh download no longer matches to the cent. Keep this folder when moving the project.
+CACHE = ROOT / "price_cache"
 START = "2015-01-02"
 END = "2026-12-11"
 
